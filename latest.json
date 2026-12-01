@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01 09:59:09",
+  "checked_at": "2026-12-02 06:36:34",
   "environment": "GitHub Actions / ubuntu-latest",
   "results": [
     {
@@ -7,7 +7,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 883.99,
+      "average_ms": 792.41,
       "errors": []
     },
     {
@@ -15,7 +15,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 818.71,
+      "average_ms": 947.13,
       "errors": []
     },
     {
@@ -23,7 +23,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 439.29,
+      "average_ms": 313.25,
       "errors": []
     },
     {
@@ -31,16 +31,22 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 891.75,
+      "average_ms": 1013.41,
       "errors": []
     },
     {
       "id": "ipip-myip",
-      "status": "available",
-      "success": 5,
+      "status": "unavailable",
+      "success": 0,
       "samples": 5,
-      "average_ms": 105.62,
-      "errors": []
+      "average_ms": null,
+      "errors": [
+        "HTTP 502",
+        "HTTP 502",
+        "HTTP 502",
+        "HTTP 502",
+        "HTTP 502"
+      ]
     }
   ],
   "source_ref": "4056a4fc20f7642c17d4427e242ed3edbd63f8dd",
