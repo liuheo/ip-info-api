@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03 05:32:14",
+  "checked_at": "2026-12-04 09:04:18",
   "environment": "GitHub Actions / ubuntu-latest",
   "results": [
     {
@@ -7,7 +7,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 770.62,
+      "average_ms": 771.29,
       "errors": []
     },
     {
@@ -15,7 +15,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 916.07,
+      "average_ms": 874.56,
       "errors": []
     },
     {
@@ -23,7 +23,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 380.13,
+      "average_ms": 340.92,
       "errors": []
     },
     {
@@ -31,21 +31,18 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 978.06,
+      "average_ms": 1012.65,
       "errors": []
     },
     {
       "id": "ipip-myip",
-      "status": "unavailable",
-      "success": 0,
+      "status": "unstable",
+      "success": 3,
       "samples": 5,
-      "average_ms": null,
+      "average_ms": 2376.38,
       "errors": [
-        "HTTP 502",
-        "HTTP 502",
-        "HTTP 502",
-        "HTTP 502",
-        "HTTP 502"
+        "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+        "URLError: <urlopen error timed out>"
       ]
     }
   ],
