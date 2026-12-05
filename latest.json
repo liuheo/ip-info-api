@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05 07:16:03",
+  "checked_at": "2026-12-05 15:43:48",
   "environment": "GitHub Actions / ubuntu-latest",
   "results": [
     {
@@ -7,7 +7,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 849.59,
+      "average_ms": 960.91,
       "errors": []
     },
     {
@@ -15,7 +15,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 704.48,
+      "average_ms": 905.41,
       "errors": []
     },
     {
@@ -23,7 +23,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 333.3,
+      "average_ms": 319.8,
       "errors": []
     },
     {
@@ -31,16 +31,21 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 848.09,
+      "average_ms": 1047.96,
       "errors": []
     },
     {
       "id": "ipip-myip",
-      "status": "available",
-      "success": 5,
+      "status": "unstable",
+      "success": 1,
       "samples": 5,
-      "average_ms": 4657.27,
-      "errors": []
+      "average_ms": 5366.43,
+      "errors": [
+        "URLError: <urlopen error timed out>",
+        "TimeoutError: The read operation timed out",
+        "TimeoutError: The read operation timed out",
+        "TimeoutError: The read operation timed out"
+      ]
     }
   ],
   "source_ref": "4056a4fc20f7642c17d4427e242ed3edbd63f8dd",
