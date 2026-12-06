@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06 21:28:23",
+  "checked_at": "2026-12-07 06:47:53",
   "environment": "GitHub Actions / ubuntu-latest",
   "results": [
     {
@@ -7,7 +7,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 1058.28,
+      "average_ms": 931.78,
       "errors": []
     },
     {
@@ -15,7 +15,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 1104.78,
+      "average_ms": 1352.73,
       "errors": []
     },
     {
@@ -23,7 +23,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 280.33,
+      "average_ms": 271.09,
       "errors": []
     },
     {
@@ -31,16 +31,18 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 1139.51,
+      "average_ms": 1146.19,
       "errors": []
     },
     {
       "id": "ipip-myip",
-      "status": "available",
-      "success": 5,
+      "status": "unstable",
+      "success": 4,
       "samples": 5,
-      "average_ms": 3416.02,
-      "errors": []
+      "average_ms": 3956.5,
+      "errors": [
+        "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      ]
     }
   ],
   "source_ref": "4056a4fc20f7642c17d4427e242ed3edbd63f8dd",
