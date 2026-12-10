@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10 10:59:33",
+  "checked_at": "2026-12-11 03:40:09",
   "environment": "GitHub Actions / ubuntu-latest",
   "results": [
     {
@@ -7,7 +7,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 632.86,
+      "average_ms": 885.92,
       "errors": []
     },
     {
@@ -15,7 +15,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 748.82,
+      "average_ms": 1373.09,
       "errors": []
     },
     {
@@ -23,7 +23,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 428.95,
+      "average_ms": 259.18,
       "errors": []
     },
     {
@@ -31,19 +31,16 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 725.97,
+      "average_ms": 1144.94,
       "errors": []
     },
     {
       "id": "ipip-myip",
-      "status": "unstable",
-      "success": 3,
+      "status": "available",
+      "success": 5,
       "samples": 5,
-      "average_ms": 1252.0,
-      "errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ]
+      "average_ms": 1963.8,
+      "errors": []
     }
   ],
   "source_ref": "4056a4fc20f7642c17d4427e242ed3edbd63f8dd",
