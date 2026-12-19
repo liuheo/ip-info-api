@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19 04:31:44",
+  "checked_at": "2026-12-19 13:08:42",
   "environment": "GitHub Actions / ubuntu-latest",
   "results": [
     {
@@ -7,7 +7,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 1049.39,
+      "average_ms": 754.77,
       "errors": []
     },
     {
@@ -15,7 +15,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 1148.44,
+      "average_ms": 1239.75,
       "errors": []
     },
     {
@@ -23,7 +23,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 404.59,
+      "average_ms": 295.81,
       "errors": []
     },
     {
@@ -31,7 +31,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 895.99,
+      "average_ms": 1041.57,
       "errors": []
     },
     {
@@ -39,7 +39,7 @@
       "status": "available",
       "success": 5,
       "samples": 5,
-      "average_ms": 436.26,
+      "average_ms": 473.78,
       "errors": []
     }
   ],
